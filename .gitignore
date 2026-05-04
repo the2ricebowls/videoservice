@@ -1,0 +1,29 @@
+node_modules
+dist
+# .env
+# .env.example
+idea.md
+.env
+/Flow_Veo3_API_Docs
+Flow_Veo3_API_Docs
+/docs
+docs
+/captchatoken-cookie
+captchatoken-cookie
+
+# API Keys & Secrets
+.env
+*.pem
+browser-runtime.bridge.ts
+src\modules\veo\browser-runtime.bridge.ts
+# Python & Virtual Envs
+__pycache__/
+.venv/
+venv/
+
+# Node.js
+node_modules/
+
+# ERP/Database rác
+*.log
+*.bak
